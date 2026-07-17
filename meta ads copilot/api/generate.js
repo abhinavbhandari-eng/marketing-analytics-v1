@@ -2,7 +2,8 @@ const { Anthropic } = require('@anthropic-ai/sdk');
 
 // Initialize Anthropic client (API key should be set in environment variables)
 const anthropic = new Anthropic({
-  apiKey: process.env.ANTHROPIC_API_KEY || '',
+  apiKey: process.env.ANTHROPIC_API_KEY || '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
+',
 });
 
 async function generate(req, res) {

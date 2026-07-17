@@ -1,0 +1,57 @@
+- generic [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: Meta Ads Copilot
+        - generic [ref=f1e6]: v2
+      - generic [ref=f1e7]:
+        - link "Home" [ref=f1e8] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=f1e9] [cursor=pointer]:
+          - /url: "#about"
+        - link "Generator" [active] [ref=f1e10] [cursor=pointer]:
+          - /url: "#generator"
+  - generic [ref=f1e59]:
+    - generic [ref=f1e60]: Campaign Blueprint Generator
+    - generic [ref=f1e61]:
+      - generic [ref=f1e62]:
+        - generic [ref=f1e63]: Business / product *
+        - textbox "Business / product *" [ref=f1e64]:
+          - /placeholder: e.g. Sainik School coaching institute
+      - generic [ref=f1e65]:
+        - generic [ref=f1e66]: Target location
+        - textbox "Target location" [ref=f1e67]:
+          - /placeholder: e.g. Dehradun, Uttarakhand
+      - generic [ref=f1e68]:
+        - generic [ref=f1e69]: Ideal customer (in your words)
+        - textbox "Ideal customer (in your words)" [ref=f1e70]:
+          - /placeholder: e.g. Parents of class 8-9 students prepping for RMS/Sainik School entrance
+      - generic [ref=f1e71]:
+        - generic [ref=f1e72]: Offer / USP
+        - textbox "Offer / USP" [ref=f1e73]:
+          - /placeholder: e.g. Free diagnostic test + 20% off first month
+      - generic [ref=f1e74]:
+        - generic [ref=f1e75]:
+          - generic [ref=f1e76]: Objective
+          - combobox "Objective" [ref=f1e77] [cursor=pointer]:
+            - option "Lead generation" [selected]
+            - option "Website traffic"
+            - option "WhatsApp / message clicks"
+            - option "Store visits / local awareness"
+            - option "Conversions / sales"
+        - generic [ref=f1e78]:
+          - generic [ref=f1e79]: Monthly budget (₹)
+          - spinbutton "Monthly budget (₹)" [ref=f1e80]
+      - generic [ref=f1e81]:
+        - generic [ref=f1e82]: Tone
+        - combobox "Tone" [ref=f1e83] [cursor=pointer]:
+          - option "Direct & trustworthy" [selected]
+          - option "Urgent / scarcity-driven"
+          - option "Warm & reassuring"
+          - option "Bold & aspirational"
+      - button "Generate campaign blueprint" [ref=f1e84] [cursor=pointer]
+    - generic [ref=f1e86]:
+      - generic [ref=f1e87]: ◈
+      - paragraph [ref=f1e88]: Fill in your campaign details and generate ad copy, audience targeting, and budget allocation — built for Meta Ads Manager.
+  - contentinfo [ref=f1e36]:
+    - paragraph [ref=f1e38]: © 2026 Meta Ads Copilot. All rights reserved.

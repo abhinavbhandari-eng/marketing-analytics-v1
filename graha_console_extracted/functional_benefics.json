@@ -1,0 +1,64 @@
+{
+  "FUNCTIONAL_BENEFICS_MAP": {
+    "Aries": {
+      "benefics": ["Sun", "Mars", "Jupiter"],
+      "malefics": ["Mercury", "Venus"],
+      "neutrals": ["Moon", "Saturn"]
+    },
+    "Taurus": {
+      "benefics": ["Saturn", "Mercury", "Sun"],
+      "malefics": ["Jupiter", "Moon", "Mars"],
+      "neutrals": ["Venus"]
+    },
+    "Gemini": {
+      "benefics": ["Venus", "Mercury"],
+      "malefics": ["Mars", "Jupiter", "Sun"],
+      "neutrals": ["Moon", "Saturn"]
+    },
+    "Cancer": {
+      "benefics": ["Mars", "Moon", "Jupiter"],
+      "malefics": ["Venus", "Mercury"],
+      "neutrals": ["Sun", "Saturn"]
+    },
+    "Leo": {
+      "benefics": ["Mars", "Sun", "Jupiter"],
+      "malefics": ["Mercury", "Venus"],
+      "neutrals": ["Moon", "Saturn"]
+    },
+    "Virgo": {
+      "benefics": ["Venus", "Mercury"],
+      "malefics": ["Mars", "Jupiter", "Moon"],
+      "neutrals": ["Sun", "Saturn"]
+    },
+    "Libra": {
+      "benefics": ["Saturn", "Venus", "Mercury"],
+      "malefics": ["Jupiter", "Sun", "Mars"],
+      "neutrals": ["Moon"]
+    },
+    "Scorpio": {
+      "benefics": ["Jupiter", "Sun", "Moon"],
+      "malefics": ["Mercury", "Venus"],
+      "neutrals": ["Mars", "Saturn"]
+    },
+    "Sagittarius": {
+      "benefics": ["Mars", "Sun", "Jupiter"],
+      "malefics": ["Venus", "Mercury"],
+      "neutrals": ["Moon", "Saturn"]
+    },
+    "Capricorn": {
+      "benefics": ["Venus", "Mercury", "Saturn"],
+      "malefics": ["Mars", "Jupiter", "Moon"],
+      "neutrals": ["Sun"]
+    },
+    "Aquarius": {
+      "benefics": ["Venus", "Saturn", "Sun"],
+      "malefics": ["Jupiter", "Moon", "Mars"],
+      "neutrals": ["Mercury"]
+    },
+    "Pisces": {
+      "benefics": ["Moon", "Mars", "Jupiter"],
+      "malefics": ["Sun", "Venus", "Mercury", "Saturn"],
+      "neutrals": []
+    }
+  }
+}

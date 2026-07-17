@@ -1,0 +1,39 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: Meta Ads Copilot
+        - generic [ref=f1e6]: v2
+      - generic [ref=f1e7]:
+        - link "Home" [ref=f1e8] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=f1e9] [cursor=pointer]:
+          - /url: "#about"
+        - link "Generator" [ref=f1e10] [cursor=pointer]:
+          - /url: "#generator"
+  - generic [ref=f1e12]:
+    - generic [ref=f1e13]:
+      - heading "Meta Ads Copilot" [level=1] [ref=f1e14]
+      - paragraph [ref=f1e15]: AI-powered ad campaign generator built for the Meta Ads Andromeda era. Create high-converting ad copy, targeting strategies, and campaign blueprints in seconds.
+      - button "Get Started Free" [ref=f1e16] [cursor=pointer]
+    - generic [ref=f1e17]:
+      - heading "How It Works" [level=2] [ref=f1e18]
+      - generic [ref=f1e19]:
+        - generic [ref=f1e20]:
+          - generic [ref=f1e21]: 🎯
+          - heading "Smart Targeting" [level=3] [ref=f1e22]
+          - paragraph [ref=f1e23]: Get audience targeting recommendations optimized for Meta's Andromeda algorithm, focusing on interest-based creative over detailed targeting.
+        - generic [ref=f1e24]:
+          - generic [ref=f1e25]: ✍️
+          - heading "Psychology-Driven Copy" [level=3] [ref=f1e26]
+          - paragraph [ref=f1e27]: Each ad variant uses proven psychological principles like scarcity, social proof, and authority to maximize conversion rates.
+        - generic [ref=f1e28]:
+          - generic [ref=f1e29]: 📊
+          - heading "Budget Optimization" [level=3] [ref=f1e30]
+          - paragraph [ref=f1e31]: Receive recommended budget splits across campaign types based on your objectives and budget for optimal testing and scaling.
+        - generic [ref=f1e32]:
+          - generic [ref=f1e33]: 👥
+          - heading "Persona Development" [level=3] [ref=f1e34]
+          - paragraph [ref=f1e35]: Get detailed audience personas with targeting recommendations and messaging tailored to each segment's pain points and motivations.
+  - contentinfo [ref=f1e36]:
+    - paragraph [ref=f1e38]: © 2026 Meta Ads Copilot. All rights reserved.

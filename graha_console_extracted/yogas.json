@@ -1,0 +1,39 @@
+{
+  "YOGAS": [
+    {
+      "name": "Gaja Kesari Yoga",
+      "condition": "Jupiter in a quadrant (1st, 4th, 7th, 10th) from the Moon",
+      "description": "Jupiter is in a quadrant from the Moon, bringing wisdom, protective grace, and reputation."
+    },
+    {
+      "name": "Chandra Mangala Yoga",
+      "condition": "Moon and Mars conjoined (same house) or in mutual aspect (opposite houses)",
+      "description": "Moon and Mars are conjoined or in mutual aspect, indicating strong financial drive, courage, and intense emotions."
+    },
+    {
+      "name": "Budhaditya Yoga",
+      "condition": "Sun and Mercury conjoined in a favorable house (not 6th, 8th, or 12th)",
+      "description": "Sun and Mercury are conjoined in a favorable house, enhancing intellectual brilliance, analytical skill, and professional visibility."
+    },
+    {
+      "name": "Dharma Karma Adhipati Yoga",
+      "condition": "Lords of 9th and 10th houses conjoined or in mutual aspect (different planets)",
+      "description": "The lords of the 9th (dharma) and 10th (karma) houses are conjoined or in mutual aspect, signaling high success, leadership, and purposeful career paths."
+    },
+    {
+      "name": "Vipreet Raj Yoga",
+      "condition": "A dusthana lord (6th, 8th, or 12th) placed in a dusthana house (6th, 8th, or 12th)",
+      "description": "A dusthana lord (6th, 8th, or 12th) is placed in a dusthana house, indicating gains, resilience, and success emerging out of sudden challenges or crises."
+    }
+  ],
+  "ASPECT_RULES": {
+    "standard": "All planets aspect the 7th house from their position",
+    "special": {
+      "Mars": "Aspects 4th, 7th, and 8th houses",
+      "Jupiter": "Aspects 5th, 7th, and 9th houses",
+      "Saturn": "Aspects 3rd, 7th, and 10th houses",
+      "Rahu": "No special aspects (nodes not considered for aspecting in this engine)",
+      "Ketu": "No special aspects (nodes not considered for aspecting in this engine)"
+    }
+  }
+}

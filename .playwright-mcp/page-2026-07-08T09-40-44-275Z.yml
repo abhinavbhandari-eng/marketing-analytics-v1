@@ -1,0 +1,133 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: Meta Ads Copilot
+        - generic [ref=f1e6]: v2
+      - generic [ref=f1e7]:
+        - link "Home" [ref=f1e8] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=f1e9] [cursor=pointer]:
+          - /url: "#about"
+        - link "Generator" [ref=f1e10] [cursor=pointer]:
+          - /url: "#generator"
+  - generic [ref=f1e59]:
+    - generic [ref=f1e60]: Campaign Blueprint Generator
+    - generic [ref=f1e61]:
+      - generic [ref=f1e62]:
+        - generic [ref=f1e63]: Business / product *
+        - textbox "Business / product *" [ref=f1e64]:
+          - /placeholder: e.g. Sainik School coaching institute
+          - text: SaaS Bookkeeping Platform
+      - generic [ref=f1e65]:
+        - generic [ref=f1e66]: Target location
+        - textbox "Target location" [ref=f1e67]:
+          - /placeholder: e.g. Dehradun, Uttarakhand
+          - text: Mumbai, India
+      - generic [ref=f1e68]:
+        - generic [ref=f1e69]: Ideal customer (in your words)
+        - textbox "Ideal customer (in your words)" [ref=f1e70]:
+          - /placeholder: e.g. Parents of class 8-9 students prepping for RMS/Sainik School entrance
+          - text: Small business owners with 5-20 employees who need clean books
+      - generic [ref=f1e71]:
+        - generic [ref=f1e72]: Offer / USP
+        - textbox "Offer / USP" [ref=f1e73]:
+          - /placeholder: e.g. Free diagnostic test + 20% off first month
+          - text: 14-day free trial + onboarding support
+      - generic [ref=f1e74]:
+        - generic [ref=f1e75]:
+          - generic [ref=f1e76]: Objective
+          - combobox "Objective" [ref=f1e77] [cursor=pointer]:
+            - option "Lead generation" [selected]
+            - option "Website traffic"
+            - option "WhatsApp / message clicks"
+            - option "Store visits / local awareness"
+            - option "Conversions / sales"
+        - generic [ref=f1e78]:
+          - generic [ref=f1e79]: Monthly budget (₹)
+          - spinbutton "Monthly budget (₹)" [ref=f1e80]: "25000"
+      - generic [ref=f1e81]:
+        - generic [ref=f1e82]: Tone
+        - combobox "Tone" [ref=f1e83] [cursor=pointer]:
+          - option "Direct & trustworthy" [selected]
+          - option "Urgent / scarcity-driven"
+          - option "Warm & reassuring"
+          - option "Bold & aspirational"
+      - button "Generate campaign blueprint" [ref=f1e84] [cursor=pointer]
+    - generic [ref=f1e85]:
+      - heading "Blueprint Output" [level=2] [ref=f1e89]
+      - generic [ref=f1e90]: Budget allocation
+      - generic [ref=f1e91]:
+        - generic [ref=f1e92]: 60%
+        - generic [ref=f1e93]: 25%
+        - generic [ref=f1e94]: 15%
+      - generic [ref=f1e95]:
+        - generic [ref=f1e96]: Lead ads (Instant Forms)
+        - generic [ref=f1e98]: Retargeting
+        - generic [ref=f1e100]: Broad testing
+      - generic [ref=f1e102]: Targeting strategy (2026 Meta playbook)
+      - generic [ref=f1e103]: "For 2026, lean on Meta's Andromeda: use broad/Advantage+ targeting and let the algorithm optimize. Keep detailed targeting minimal (1-2 interest stacks max). Creative is the real lever — rotate 3-4 variants weekly. Objective: Lead generation. Geo: Mumbai, India."
+      - generic [ref=f1e104]: Ad copy variants
+      - generic [ref=f1e105]:
+        - generic [ref=f1e106]:
+          - generic [ref=f1e107]:
+            - generic [ref=f1e108]: Problem → Solution
+            - generic [ref=f1e109]: AIDA
+          - generic [ref=f1e110]: "SaaS Bookkeeping Platform: the easier way to get results"
+          - generic [ref=f1e111]: Tired of slow progress? SaaS Bookkeeping Platform helps you move faster with a clear, proven path. 14-day free trial + onboarding support.
+          - generic [ref=f1e112]:
+            - generic [ref=f1e113]: Get started
+            - generic [ref=f1e114]: ◆ Problem–Solution framing
+        - generic [ref=f1e115]:
+          - generic [ref=f1e116]:
+            - generic [ref=f1e117]: Social Proof
+            - generic [ref=f1e118]: PAS
+          - generic [ref=f1e119]: Why Mumbai, India customers choose SaaS Bookkeeping Platform
+          - generic [ref=f1e120]: Join the people already seeing results with SaaS Bookkeeping Platform. Real outcomes, real support. 14-day free trial + onboarding support.
+          - generic [ref=f1e121]:
+            - generic [ref=f1e122]: Get started
+            - generic [ref=f1e123]: ◆ Social proof
+        - generic [ref=f1e124]:
+          - generic [ref=f1e125]:
+            - generic [ref=f1e126]: Scarcity / Urgency
+            - generic [ref=f1e127]: FOMO
+          - generic [ref=f1e128]: Spots are limited — start with SaaS Bookkeeping Platform today
+          - generic [ref=f1e129]: Don't wait. The best time to begin is now, and we've made it risk-free to try. 14-day free trial + onboarding support.
+          - generic [ref=f1e130]:
+            - generic [ref=f1e131]: Get started
+            - generic [ref=f1e132]: ◆ Scarcity / loss aversion
+        - generic [ref=f1e133]:
+          - generic [ref=f1e134]:
+            - generic [ref=f1e135]: Authority
+            - generic [ref=f1e136]: Cialdini
+          - generic [ref=f1e137]: "Backed by expertise: SaaS Bookkeeping Platform"
+          - generic [ref=f1e138]: Built on methods that work. SaaS Bookkeeping Platform brings structure and accountability so you actually hit your goal. 14-day free trial + onboarding support.
+          - generic [ref=f1e139]:
+            - generic [ref=f1e140]: Get started
+            - generic [ref=f1e141]: ◆ Authority
+      - generic [ref=f1e142]: Audience personas to target
+      - generic [ref=f1e143]:
+        - generic [ref=f1e144]: Primary — Small business owners with 5-20 employees who need clean books
+        - generic [ref=f1e145]: Mumbai, India · 25-45 · interest-based (let Andromeda find the rest)
+        - generic [ref=f1e146]: "Focus spend here. Lead with the strongest proof + offer. Messaging should speak directly to the stated need: Small business owners with 5-20 employees who need clean books."
+      - generic [ref=f1e147]:
+        - generic [ref=f1e148]: Warm engagers
+        - generic [ref=f1e149]: Anyone who engaged with your IG/FB content or visited site in 30 days
+        - generic [ref=f1e150]: Cheapest conversions. Use social proof + urgency. Exclude past purchasers/lead-form submitters.
+      - generic [ref=f1e151]:
+        - generic [ref=f1e152]: Broad expansion
+        - generic [ref=f1e153]: Advantage+ audience, 1% lookalike of past converters (if any)
+        - generic [ref=f1e154]: Let the algorithm explore. Cap at ~15% of budget until it proves ROAS.
+      - generic [ref=f1e155]: Retargeting layer
+      - list [ref=f1e156]:
+        - listitem [ref=f1e157]: Build a 30-day site-visitor audience and a 7-day video-viewers audience.
+        - listitem [ref=f1e158]: Exclude converters/lead-form submitters from prospecting to avoid wasted spend.
+        - listitem [ref=f1e159]: Use a stronger offer (discount, free call) on the retargeting layer than on cold.
+      - generic [ref=f1e160]: Setup notes
+      - list [ref=f1e161]:
+        - listitem [ref=f1e162]: Set up the Meta Pixel + Conversions API before spending — track the event tied to "Lead generation".
+        - listitem [ref=f1e163]: Start with ₹25000/mo; scale only after a winning creative emerges.
+        - listitem [ref=f1e164]: Use 1:1 and 4:5 image/video; keep primary text under 125 characters for feed reach.
+        - listitem [ref=f1e165]: Run a 3-ad set A/B (problem / proof / urgency) for 5-7 days, then kill losers.
+  - contentinfo [ref=f1e36]:
+    - paragraph [ref=f1e38]: © 2026 Meta Ads Copilot. All rights reserved.

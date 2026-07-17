@@ -3,13 +3,19 @@
   "builds": [
     {
       "src": "server.js",
-      "use": "@vercel/node"
+      "use": "@vercel/node",
+      "routes": [
+        {
+          "src": "/api/(.*)",
+          "dest": "server.js"
+        }
+      ]
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "server.js"
+      "dest": "/meta-ads-copilot.html"
     }
   ],
   "env": {

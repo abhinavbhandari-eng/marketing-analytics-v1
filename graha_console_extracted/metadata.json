@@ -1,0 +1,37 @@
+{
+  "sourceFile": "graha_console_offline.html",
+  "extractionDate": "2026-07-08T13:09:54+05:30",
+  "fileSizeBytes": 139847,
+  "description": "Graha Console - 100% Offline Vedic Astrology Engine",
+  "title": "Graha Console — Offline",
+  "version": "1.0 (implied)",
+  "keyFeatures": [
+    "100% offline - no API calls",
+    "Swiss Ephemeris validated ephemeris engine (max error ~0.1°)",
+    "Lahiri Ayanamsa calculation",
+    "Whole Sign house system",
+    "Vimshottari Dasha (Mahadasha + Antardasha)",
+    "Current transit calculations (Saturn, Jupiter, Rahu, Ketu)",
+    "Yoga detection (Gaja Kesari, Chandra Mangala, Budhaditya, Dharma Karma Adhipati, Vipreet Raj)",
+    "Functional benefic/malefic analysis by Lagna",
+    "Natal aspect calculation (standard + special aspects)",
+    "Interactive chat-based interpretation engine",
+    "City database with 1000+ locations (India + major world cities)",
+    "Offline geocoding with autocomplete",
+    "SVG Rasi Chakra rendering",
+    "Vedic remedies (Upayas) for all planets",
+    "Three Google Fonts loaded externally (Cinzel, Outfit, JetBrains Mono)"
+  ],
+  "externalDependencies": [
+    "Google Fonts: Cinzel (500,600,700), Outfit (300,400,500,600), JetBrains Mono (400,500)"
+  ],
+  "noExternalAssets": true,
+  "embeddedAssets": [
+    "CSS styles (inline)",
+    "SVG chart rendering (generated programmatically)",
+    "City database (1004 cities)",
+    "Ephemeris engine (complete JS implementation)",
+    "Interpretation engine (complete JS implementation)",
+    "Vedic remedies database"
+  ]
+}
